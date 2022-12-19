@@ -1,3 +1,7 @@
+<script>
+    export const prerender = true;
+    export const csr = false;
+</script>
 <div class="container">
 	<article>
 		<h2>Tochter Zion freue dich</h2>
