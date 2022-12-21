@@ -22,9 +22,14 @@
 			Ewig steht dein Friedensthron,<br />
 			du, des ewgen Vaters Kind.
 		</p>
+		<p>
+			Tochter Zion, freue dich!<br/>
+			Jauchze laut, Jerusalem!
+		</p>
 		<p class="ccli">
+			Friedrich Heinrich Ranke<br/>
+			Georg Friedrich Händel<br />
 			CCLI-Liednummer 4339384<br />
-			Friedrich Heinrich Ranke | Georg Friedrich Händel<br />
 			CCLI-Lizenznummer 1879459
 		</p>
 	</details>
@@ -201,8 +206,10 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<p class="ccli">
+			Heinrich Holzschuher<br/>
+			Johann Gottfried Herder<br/>
+			Johannes Daniel Falk<br />
 			CCLI-Liednummer 4340270<br />
-			Heinrich Holzschuher | Johann Gottfried Herder | Johannes Daniel Falk<br />
 			CCLI-Lizenznummer 1879459
 		</p>
 	</details>

@@ -40,22 +40,20 @@
 			Er kommt in unsre Zeit.<br />
 			Er wird kommen in großer Herrlichkeit.
 		</p>
-		<h2>PreChorus</h2>
+		<h2>Chorus</h2>
 		<p>
 			Er kommt durch die Zeit,<br />
 			Macht euch auf, seid bereit.<br />
 			Er kommt in der Nacht,<br />
 			Findet jeden, der wacht.<br />
 			Er kommt in die Welt<br />
-			Und er schlägt auf sein Zelt unter uns.
-		</p>
-		<h2>Chrous</h2>
-		<p>
+			Und er schlägt auf sein Zelt unter uns.<br/>
+			<br/>
 			Ehre sei Gott in der Höhe,<br />
 			Er steigt hinab in die Tiefe.<br />
 			Ehre sei Gott, der uns seinen Frieden bringt.
 		</p>
-		<h2>Vers 1</h2>
+		<h2>Vers 2</h2>
 		<p>
 			Er wohnt, wo man ihn einlässt,<br />
 			Vor der Tür klopft er an.<br />
@@ -64,17 +62,15 @@
 			Wie ein Mahl, wie ein Fest.<br />
 			Und das Brot dieses Lebens ist er selbst.
 		</p>
-		<h2>PreChorus</h2>
+		<h2>Chorus</h2>
 		<p>
 			Er kommt durch die Zeit,<br />
 			Macht euch auf, seid bereit.<br />
 			Er kommt in der Nacht,<br />
 			Findet jeden, der wacht.<br />
 			Er kommt in die Welt<br />
-			Und er schlägt auf sein Zelt unter uns.
-		</p>
-		<h2>Chrous</h2>
-		<p>
+			Und er schlägt auf sein Zelt unter uns.<br/>
+			<br/>
 			Ehre sei Gott in der Höhe,<br />
 			Er steigt hinab in die Tiefe.<br />
 			Ehre sei Gott, der uns seinen Frieden bringt.<br /><br />
@@ -82,7 +78,7 @@
 			Er steigt hinab in die Tiefe.<br />
 			Ehre sei Gott, der uns seinen Frieden bringt.
 		</p>
-		<h2>PreChorus</h2>
+		<h2>Chorus</h2>
 		<p>
 			Er kommt durch die Zeit,<br />
 			Macht euch auf, seid bereit.<br />
@@ -94,8 +90,11 @@
 			Ehre sei Gott in der Höhe,<br />
 			Er steigt hinab in die Tiefe.<br />
 			Ehre sei Gott, der uns seinen Frieden bringt.<br />
-			<br />
 			Ehre sei Gott!
+		</p>
+		<p class="ccli">
+			Albert Frey<br/>
+			© 2010 FREYKLANG (Verwaltet von Gerth Medien)
 		</p>
 	</details>
 
@@ -153,6 +152,11 @@
 			Emmanuel. Emmanuel. Emmanuel.<br />
 			Emmanuel. Emmanuel. Emmanuel.
 		</p>
+		<p class="ccli">
+			Hubert Pankratz | Reuben Morgan<br/>
+			© 2005 Hillsong Music Publishing<br/>
+			Australia (Verwaltet von Universal Music Publishing Ltd)
+		</p>
 	</details>
 
 	<details>
@@ -182,8 +186,10 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<p class="ccli">
+			Heinrich Holzschuher<br/>
+			Johann Gottfried Herder<br/>
+			Johannes Daniel Falk<br />
 			CCLI-Liednummer 4340270<br />
-			Heinrich Holzschuher | Johann Gottfried Herder | Johannes Daniel Falk<br />
 			CCLI-Lizenznummer 1879459
 		</p>
 	</details>
