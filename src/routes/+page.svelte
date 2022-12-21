@@ -1,4 +1,4 @@
-<div class="container">
+<div>
 	<article>
 		<h2>Tochter Zion freue dich</h2>
 		<h3>Vers 1</h3>
