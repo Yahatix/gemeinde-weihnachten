@@ -1,0 +1,212 @@
+<div>
+	<details>
+		<summary>Tochter Zion freue dich</summary>
+		<h2>Vers 1</h2>
+		<p>
+			Tochter Zion, freue dich,<br />
+			jauchze laut, Jerusalem!<br />
+			Sieh, dein König kommt zu dir,<br />
+			ja, er kommt, der Friedefürst.
+		</p>
+		<h2>Vers 2</h2>
+		<p>
+			Hosianna, Davids Sohn,<br />
+			sei gesegnet deinem Volk!<br />
+			Gründe nun dein ewig Reich,<br />
+			Hosianna in der Höh!
+		</p>
+		<h2>Vers 3</h2>
+		<p>
+			Hosianna, Davids Sohn,<br />
+			sei gegrüßet, König mild!<br />
+			Ewig steht dein Friedensthron,<br />
+			du, des ewgen Vaters Kind.
+		</p>
+		<p class="ccli">
+			CCLI-Liednummer 4339384<br />
+			Friedrich Heinrich Ranke | Georg Friedrich Händel<br />
+			CCLI-Lizenznummer 1879459
+		</p>
+	</details>
+
+	<details>
+		<summary>Er Kommt</summary>
+		<h2>Vers 1</h2>
+		<p>
+			Auf den Flügeln des Windes,<br />
+			Auf den Wolken kommt er.<br />
+			In Gestalt eines Kindes, kommt der Herr.<br />
+			Er kam als der Erlöser,<br />
+			Er kommt in unsre Zeit.<br />
+			Er wird kommen in großer Herrlichkeit.
+		</p>
+		<h2>PreChorus</h2>
+		<p>
+			Er kommt durch die Zeit,<br />
+			Macht euch auf, seid bereit.<br />
+			Er kommt in der Nacht,<br />
+			Findet jeden, der wacht.<br />
+			Er kommt in die Welt<br />
+			Und er schlägt auf sein Zelt unter uns.
+		</p>
+		<h2>Chrous</h2>
+		<p>
+			Ehre sei Gott in der Höhe,<br />
+			Er steigt hinab in die Tiefe.<br />
+			Ehre sei Gott, der uns seinen Frieden bringt.
+		</p>
+		<h2>Vers 1</h2>
+		<p>
+			Er wohnt, wo man ihn einlässt,<br />
+			Vor der Tür klopft er an.<br />
+			Wo man ihn den Herrn sein lässt, kommt er an.<br />
+			Er will uns Leben geben,<br />
+			Wie ein Mahl, wie ein Fest.<br />
+			Und das Brot dieses Lebens ist er selbst.
+		</p>
+		<h2>PreChorus</h2>
+		<p>
+			Er kommt durch die Zeit,<br />
+			Macht euch auf, seid bereit.<br />
+			Er kommt in der Nacht,<br />
+			Findet jeden, der wacht.<br />
+			Er kommt in die Welt<br />
+			Und er schlägt auf sein Zelt unter uns.
+		</p>
+		<h2>Chrous</h2>
+		<p>
+			Ehre sei Gott in der Höhe,<br />
+			Er steigt hinab in die Tiefe.<br />
+			Ehre sei Gott, der uns seinen Frieden bringt.<br /><br />
+			Ehre sei Gott in der Höhe,<br />
+			Er steigt hinab in die Tiefe.<br />
+			Ehre sei Gott, der uns seinen Frieden bringt.
+		</p>
+		<h2>PreChorus</h2>
+		<p>
+			Er kommt durch die Zeit,<br />
+			Macht euch auf, seid bereit.<br />
+			Er kommt in der Nacht,<br />
+			Findet jeden, der wacht.<br />
+			Er kommt in die Welt<br />
+			Und er schlägt auf sein Zelt unter uns.<br />
+			<br />
+			Ehre sei Gott in der Höhe,<br />
+			Er steigt hinab in die Tiefe.<br />
+			Ehre sei Gott, der uns seinen Frieden bringt.<br />
+			<br />
+			Ehre sei Gott!
+		</p>
+	</details>
+
+	<details>
+		<summary>Emmanuel</summary>
+		<h2>Vers 1</h2>
+		<p>
+			Heilig, heilig,<br />
+			ich will vor dir knien,<br />
+			mein König, Herr.<br />
+			Halleluja,<br />
+			denn du kamst zu uns<br />
+			und machst alles neu.
+		</p>
+		<h2>Chorus</h2>
+		<p>
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel
+		</p>
+		<h2>Vers 2</h2>
+		<p>
+			Unbegreiflich,<br />
+			auch der kleinste Stern ist von dir gemacht.<br />
+			Dennoch liebst du und berufst du mich;<br />
+			ich will dir folgen, Herr.
+		</p>
+		<h2>Chorus</h2>
+		<p>
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel
+		</p>
+		<h2>Bridge</h2>
+		<p>
+			Heilig, heilig,<br />
+			Gott allmächtig,<br />
+			keiner ist wie du.<br />
+			Heilig, heilig,<br />
+			Gott allmächtig,<br />
+			keiner ist wie du.
+		</p>
+		<h2>Chorus</h2>
+		<p>
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel
+		</p>
+		<h2>Schluss</h2>
+		<p>
+			Emmanuel. Emmanuel. Emmanuel.<br />
+			Emmanuel. Emmanuel. Emmanuel.<br />
+			Emmanuel. Emmanuel. Emmanuel.
+		</p>
+	</details>
+
+	<details>
+		<summary>O du fröhliche o du selige</summary>
+		<h2>Vers 1</h2>
+		<p>
+			O du fröhliche, o du selige,<br />
+			gnadenbringende Weihnachtszeit!<br />
+			Welt ging verloren,<br />
+			Christ ist geboren.<br />
+			Freue, freue dich, o Christenheit!
+		</p>
+		<h2>Vers 2</h2>
+		<p>
+			O du fröhliche, o du selige,<br />
+			gnadenbringende Weihnachtszeit!<br />
+			Christ ist erschienen,<br />
+			uns zu versühnen.<br />
+			Freue, freue dich, o Christenheit!
+		</p>
+		<h2>Vers 3</h2>
+		<p>
+			O du fröhliche, o du selige,<br />
+			gnadenbringende Weihnachtszeit!<br />
+			Himmlische Heere<br />
+			jauchzen dir Ehre.<br />
+			Freue, freue dich, o Christenheit!
+		</p>
+		<p class="ccli">
+			CCLI-Liednummer 4340270<br />
+			Heinrich Holzschuher | Johann Gottfried Herder | Johannes Daniel Falk<br />
+			CCLI-Lizenznummer 1879459
+		</p>
+	</details>
+</div>
+
+<style>
+	details {
+		text-decoration: none;
+		padding: 0.5rem 0;
+		text-align: center;
+	}
+	summary {
+		font-size: max(2em, 5vw);
+	}
+	h2 {
+		font-size: max(1.4em, 3.4vw);
+		text-decoration: underline;
+	}
+	p {
+		font-size: max(1.2em, 3.4vw);
+	}
+	.ccli {
+		font-size: 12px;
+		font-style: italic;
+	}
+</style>
