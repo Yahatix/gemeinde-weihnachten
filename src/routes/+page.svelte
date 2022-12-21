@@ -221,7 +221,17 @@
 		width: 100vw;
 		height: 100vh;
 	}
-	article p {
+
+	article {
+		text-decoration: none;
+	}
+	h2 {
+		font-size: max(1.6em, 3.4vw);
+	}
+	h3{
+		font-size: max(1.4em, 3.4vw);
+	}
+	p {
 		font-size: max(1.2em, 3.4vw);
 	}
 </style>
