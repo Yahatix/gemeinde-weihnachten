@@ -3,28 +3,30 @@
 		<summary>Tochter Zion freue dich</summary>
 		<h2>Vers 1</h2>
 		<p>
-			Tochter Zion, freue dich,<br />
-			jauchze laut, Jerusalem!<br />
-			Sieh, dein König kommt zu dir,<br />
-			ja, er kommt, der Friedefürst.
+			Tochter Zion, freue dich!<br />
+			Jauchze laut, Jerusalem!<br />
+			Sieh, dein König kommt zu dir!<br />
+			Ja, er kommt, der Friedensfürst.<br />
+			Tochter Zion, freue dich!<br />
+			Jauchze laut, Jerusalem!
 		</p>
 		<h2>Vers 2</h2>
 		<p>
 			Hosianna, Davids Sohn,<br />
 			sei gesegnet deinem Volk!<br />
-			Gründe nun dein ewig Reich,<br />
-			Hosianna in der Höh!
+			Gründe nun dein ewig Reich.<br />
+			Hosianna in der Höh’.<br />
+			Hosianna, Davids Sohn,<br />
+			sei gesegnet deinem Volk!
 		</p>
 		<h2>Vers 3</h2>
 		<p>
 			Hosianna, Davids Sohn,<br />
 			sei gegrüßet, König mild!<br />
 			Ewig steht dein Friedensthron,<br />
-			du, des ewgen Vaters Kind.
-		</p>
-		<p>
-			Tochter Zion, freue dich!<br/>
-			Jauchze laut, Jerusalem!
+			du, des ewig Vaters Kind.<br />
+			Hosianna, Davids Sohn,<br />
+			sei gegrüßet, König mild!
 		</p>
 		<p class="ccli">
 			Friedrich Heinrich Ranke<br/>
