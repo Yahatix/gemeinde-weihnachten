@@ -40,43 +40,59 @@
 		<summary>Das Wunder von Weihnachten</summary>
 		<h2>Strophe 1</h2>
 		<p>
-			Ich liebe die Weihnachtsgeschenke. Ich liebe den Nikolaus.<br />
-			Endlich ist jetzt nun Dezember und er kommt zu uns nach Haus.<br />
-			Ich liebe die Weihnachtsplätzchen. Ich liebe das Marzipan.<br />
-			Wäre gern ein Profibäcker, weil man da viel schlecken kann.
+			Ich liebe die Weihnachtsgeschenke.<br />
+			Ich liebe den Nikolaus.<br />
+			Endlich ist jetzt nun Dezember und er<br />
+			kommt zu uns nach Haus.<br />
+			Ich liebe die Weihnachtsplätzchen.<br />
+			Ich liebe das Marzipan.<br />
+			Wäre gern ein Profibäcker, weil man da<br />
+			viel schlecken kann.
 		</p>
 		<h2>Refrain</h2>
 		<p>
-			Doch das Wunder, das Wunder von Weihnachten<br />
-			ist viel größer ist so viel mehr.<br />
-			Doch das Wunder, das Wunder von Weihnachten<br />
-			ist viel größer ist so viel mehr.
+			Doch das Wunder, das Wunder von<br />
+			Weihnachten	ist viel größer ist so viel<br />
+			mehr.<br />
+			Doch das Wunder, das Wunder von<br />
+			Weihnachten	ist viel größer ist so viel<br />
+			mehr.
 		</p>
 		<h2>Strophe 2</h2>
 		<p>
-			Ich liebe die Weihnachtslieder. Ich liebe das Krippenspiel.<br />
-			Alle, alle Jahre wieder wird gesungen, schön und viel.<br />
-			Ich liebe die goldnen Sterne. Ich liebe den Weihnachtsbaum.<br />
-			Wenn die roten Kerzen brennen, glitzert alles wie im Traum.
+			Ich liebe die Weihnachtslieder.<br />
+			Ich liebe das Krippenspiel.<br />
+			Alle, alle Jahre wieder wird gesungen,<br />
+			schön und viel.<br />
+			Ich liebe die goldnen Sterne. Ich liebe<br />
+			den Weihnachtsbaum.<br />
+			Wenn die roten Kerzen brennen,
+			<br />glitzert alles wie im Traum.
 		</p>
 		<h2>Refrain</h2>
 		<p>
-			Doch das Wunder, das Wunder von Weihnachten<br />
-			ist viel größer ist so viel mehr.<br />
-			Doch das Wunder, das Wunder von Weihnachten<br />
-			ist viel größer ist so viel mehr.<br />
+			Doch das Wunder, das Wunder von<br />
+			Weihnachten	ist viel größer ist so viel<br />
+			mehr.<br />
+			Doch das Wunder, das Wunder von<br />
+			Weihnachten	ist viel größer ist so viel<br />
+			mehr.
 		</p>
 		<h2>Strophe 3</h2>
 		<p>
-			Ich liebe die vielen Lichter. Ich liebe den Tannenduft.<br />
-			Und ich mag die weißen Flocken, wie sie tanzen in der Luft.
+			Ich liebe die vielen Lichter. Ich liebe<br />
+			den Tannenduft.<br />
+			Und ich mag die weißen Flocken, wie<br />
+			sie tanzen in der Luft.
 		</p>
 		<h2>Refrain</h2>
 		<p>
-			Doch das Wunder, das Wunder von Weihnachten<br />
-			ist viel größer ist so viel mehr.<br />
-			Doch das Wunder, das Wunder von Weihnachten<br />
-			ist viel größer ist so viel mehr. 2x<br />
+			Doch das Wunder, das Wunder von<br />
+			Weihnachten	ist viel größer ist so viel<br />
+			mehr.<br />
+			Doch das Wunder, das Wunder von<br />
+			Weihnachten	ist viel größer ist so viel<br />
+			mehr.
 		</p>
 		<p class="ccli">
 			Text und Musik: Markus Heusser<br />
@@ -92,43 +108,49 @@
 			Keiner hat einen Platz für euch.<br />
 			Jeder lässt seine Türen zu.<br />
 			Keiner hat einen Platz für euch.<br />
-			Jeder denkt: Lasst mich bloß in Ruh. 2x
+			Jeder denkt: Lasst mich bloß in Ruh. <b>2x</b>
 		</p>
 		<h2>Vers 1</h2>
 		<p>
-			Tagelang sind wir gereist und endlich doch am Ziel.<br />
-			„Lieber Wirt, habt ihr noch Platz, sie brauchen ja nicht viel.“
+			Tagelang sind wir gereist und endlich<br />
+			doch am Ziel.<br />
+			„Lieber Wirt, habt ihr noch Platz, sie<br />
+			brauchen ja nicht viel.“
 		</p>
 		<h2>Refrain</h2>
 		<p>
 			Keiner hat einen Platz für euch.<br />
 			Jeder lässt seine Türen zu.<br />
 			Keiner hat einen Platz für euch.<br />
-			Jeder denkt: Lasst mich bloß in Ruh. 2x
+			Jeder denkt: Lasst mich bloß in Ruh. <b>2x</b>
 		</p>
 		<h2>Vers 2</h2>
 		<p>
-			Auch beim Nächsten klappt es nicht, Verzweiflung macht sich breit.<br />
-			Arme Frau braucht schnell ein Bett, denn es ist bald so weit.
+			Auch beim Nächsten klappt es nicht,<br/>
+			Verzweiflung macht sich breit.<br />
+			Arme Frau braucht schnell ein Bett,<br/>
+			denn es ist bald so weit.
 		</p>
 		<h2>Refrain</h2>
 		<p>
 			Keiner hat einen Platz für euch.<br />
 			Jeder lässt seine Türen zu.<br />
 			Keiner hat einen Platz für euch.<br />
-			Jeder denkt: Lasst mich bloß in Ruh. 2x
+			Jeder denkt: Lasst mich bloß in Ruh. <b>2x</b>
 		</p>
 		<h2>Vers 3</h2>
 		<p>
-			Was bleibt übrig für die zwei? `nen Raum brauchen sie nun!<br />
-			Das Kind wird bald geboren sein. Was sollen sie nur tun?
+			Was bleibt übrig für die zwei? `nen<br/>
+			Raum brauchen sie nun!<br />
+			Das Kind wird bald geboren sein.<br/>
+			Was sollen sie nur tun?
 		</p>
 		<h2>Refrain</h2>
 		<p>
 			Keiner hat einen Platz für euch.<br />
 			Jeder lässt seine Türen zu.<br />
 			Keiner hat einen Platz für euch.<br />
-			Jeder denkt: Lasst mich bloß in Ruh. 2x
+			Jeder denkt: Lasst mich bloß in Ruh. <b>2x</b>
 		</p>
 		<p class="ccli">
 			Text: Gertrud Schmalenbach<br />
@@ -143,8 +165,10 @@
 		<summary>Frieden für die Erde</summary>
 		<h2>Refrain:</h2>
 		<p>
-			Frieden für die Erde, Frieden für die ganze Welt!<br />
-			Frieden für die Erde, Frieden für die ganze Welt!
+			Frieden für die Erde, Frieden für die<br/>
+			ganze Welt!<br />
+			Frieden für die Erde, Frieden für die<br/>
+			ganze Welt!
 		</p>
 		<h2>Vers 1:</h2>
 		<p>
@@ -155,8 +179,10 @@
 		</p>
 		<h2>Refrain:</h2>
 		<p>
-			Frieden für die Erde, Frieden für die ganze Welt!<br />
-			Frieden für die Erde, Frieden für die ganze Welt!<br />
+			Frieden für die Erde, Frieden für die<br/>
+			ganze Welt!<br />
+			Frieden für die Erde, Frieden für die<br/>
+			ganze Welt!
 		</p>
 		<h2>Vers 2:</h2>
 		<p>
@@ -172,8 +198,10 @@
 		</p>
 		<h2>Refrain:</h2>
 		<p>
-			Frieden für die Erde, Frieden für die ganze Welt!<br />
-			Frieden für die Erde, Frieden für die ganze Welt! 2x
+			Frieden für die Erde, Frieden für die<br/>
+			ganze Welt!<br />
+			Frieden für die Erde, Frieden für die<br/>
+			ganze Welt!
 		</p>
 		<p class="ccli">
 			Text und Musik: Heidi Klingberg<br />

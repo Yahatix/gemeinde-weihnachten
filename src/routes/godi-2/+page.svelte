@@ -1,21 +1,18 @@
 <div>
 	<details>
 		<summary>Tochter Zion freue dich</summary>
-		<h2>Vers 1</h2>
 		<p>
 			Tochter Zion, freue dich!<br />
 			Jauchze laut, Jerusalem!<br />
 			Sieh, dein König kommt zu dir!<br />
 			Ja, er kommt, der Friedensfürst.
 		</p>
-		<h2>Vers 2</h2>
 		<p>
 			Hosianna, Davids Sohn,<br />
 			sei gesegnet deinem Volk!<br />
 			Gründe nun dein ew’ges Reich.<br />
 			Hosianna in der Höh’.
 		</p>
-		<h2>Vers 3</h2>
 		<p>
 			Hosianna, Davids Sohn,<br />
 			sei gegrüßet, König mild!<br />
