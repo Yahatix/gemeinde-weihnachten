@@ -233,13 +233,13 @@
 	<details>
 		<summary>Ein kleiner Stall</summary>
 		<h2>Strophe 1</h2>
-		<p>
+		<p class="mb-4">
 			Ein kleiner Stall, er steht ganz leer, dort hinten auf dem Feld. Hier wird das Lamm
 			vorübergehend heimlich abgestellt. Der kleine Stall ist ideal, hier kommt kein Mensch vorbei.
 			Dort findet niemand unser Schaf, hier wird es sicher sein.
 		</p>
 		<h2>Refrain</h2>
-		<p>
+		<p class="mb-4">
 			Bald sind wir reich. Bald fließt das Geld und dann gehört uns diese Welt! Bald sind wir reich.
 			Und jeder weiß: Es ist nicht gut, was wir hier tun.
 		</p>
@@ -340,6 +340,7 @@
 	h2 {
 		font-size: max(1.4em, 3.4vw);
 		text-decoration: underline;
+		font-weight: bold;
 	}
 	p {
 		font-size: max(1.2em, 3.4vw);
