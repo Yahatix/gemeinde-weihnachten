@@ -112,7 +112,7 @@
 	<details>
 		<summary>Er Kommt</summary>
 		<h2>Vers 1</h2>
-		<p>
+		<p class="mb-4">
 			Auf den Flügeln des Windes,<br />
 			Auf den Wolken kommt er.<br />
 			In Gestalt eines Kindes, kommt der Herr.<br />
@@ -121,7 +121,7 @@
 			Er wird kommen in großer Herrlichkeit.
 		</p>
 		<h2>Chorus</h2>
-		<p>
+		<p class="mb-4">
 			Er kommt durch die Zeit,<br />
 			Macht euch auf, seid bereit.<br />
 			Er kommt in der Nacht,<br />
@@ -134,7 +134,7 @@
 			Ehre sei Gott, der uns seinen Frieden bringt.
 		</p>
 		<h2>Vers 2</h2>
-		<p>
+		<p class="mb-4">
 			Er wohnt, wo man ihn einlässt,<br />
 			Vor der Tür klopft er an.<br />
 			Wo man ihn den Herrn sein lässt, kommt er an.<br />
@@ -143,7 +143,7 @@
 			Und das Brot dieses Lebens ist er selbst.
 		</p>
 		<h2>Chorus</h2>
-		<p>
+		<p class="mb-4">
 			Er kommt durch die Zeit,<br />
 			Macht euch auf, seid bereit.<br />
 			Er kommt in der Nacht,<br />
@@ -159,7 +159,7 @@
 			Ehre sei Gott, der uns seinen Frieden bringt.
 		</p>
 		<h2>Chorus</h2>
-		<p>
+		<p class="mb-4">
 			Er kommt durch die Zeit,<br />
 			Macht euch auf, seid bereit.<br />
 			Er kommt in der Nacht,<br />
@@ -181,7 +181,7 @@
 	<details>
 		<summary>Emmanuel</summary>
 		<h2>Vers 1</h2>
-		<p>
+		<p class="mb-4">
 			Heilig, heilig,<br />
 			ich will vor dir knien,<br />
 			mein König, Herr.<br />
@@ -190,28 +190,28 @@
 			und machst alles neu.
 		</p>
 		<h2>Chorus</h2>
-		<p>
+		<p class="mb-4">
 			Emmanuel, Gott mit uns,<br />
 			du lässt mich niemals los.<br />
 			Hirte und Herr, ja du wachst über mir,<br />
 			Emmanuel
 		</p>
 		<h2>Vers 2</h2>
-		<p>
+		<p class="mb-4">
 			Unbegreiflich,<br />
 			auch der kleinste Stern ist von dir gemacht.<br />
 			Dennoch liebst du und berufst du mich;<br />
 			ich will dir folgen, Herr.
 		</p>
 		<h2>Chorus</h2>
-		<p>
+		<p class="mb-4">
 			Emmanuel, Gott mit uns,<br />
 			du lässt mich niemals los.<br />
 			Hirte und Herr, ja du wachst über mir,<br />
 			Emmanuel
 		</p>
 		<h2>Bridge</h2>
-		<p>
+		<p class="mb-4">
 			Heilig, heilig,<br />
 			Gott allmächtig,<br />
 			keiner ist wie du.<br />
@@ -220,14 +220,14 @@
 			keiner ist wie du.
 		</p>
 		<h2>Chorus</h2>
-		<p>
+		<p class="mb-4">
 			Emmanuel, Gott mit uns,<br />
 			du lässt mich niemals los.<br />
 			Hirte und Herr, ja du wachst über mir,<br />
 			Emmanuel
 		</p>
 		<h2>Schluss</h2>
-		<p>
+		<p class="mb-4">
 			Emmanuel. Emmanuel. Emmanuel.<br />
 			Emmanuel. Emmanuel. Emmanuel.<br />
 			Emmanuel. Emmanuel. Emmanuel.
