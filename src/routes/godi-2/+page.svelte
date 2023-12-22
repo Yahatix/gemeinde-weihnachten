@@ -1,5 +1,5 @@
 <div>
-	<details>
+	<!-- <details>
 		<summary>Tochter Zion freue dich</summary>
 		<p>
 			Tochter Zion, freue dich!<br />
@@ -28,6 +28,85 @@
 			Friedrich Heinrich Ranke | Georg Friedrich Händel<br />
 			CCLI-Lizenznummer 1879459
 		</p>
+	</details> -->
+
+	<details>
+		<summary>Go tell it on the mountain</summary>
+		<h3 class="no-underline">Es wird nur die Englische variante gesungen</h3>
+		{#snippet chorus()}
+		<h2>Chorus</h2>
+		<p>
+			Go, tell it on the mountain,<br />
+			over the hills and everywhere.<br />
+			Go, tell it on the mountain,<br />
+			that Jesus Christ is born.
+		</p>
+		<p class="italic  mt-2 mb-4">
+			Kommt, ruft es von den Bergen<br />
+			Über die Hügel und überall<br />
+			Kommt, ruft es von den Bergen<br />
+			Dass Jesus Christus geboren wurde.
+		</p>
+		{/snippet}
+
+		{@render chorus()}
+
+		<h2>Vers 1</h2>
+		<p>
+			While shepherds kept their watching<br />
+			o´er silent flocks by night<br />
+			Behold throughout the heavens<br />
+			there shone a holy light.
+		</p>
+		<p class="italic mt-2 mb-4">
+			Während die Hirten nachts ihre Wache<br />
+			Über stille Herden hielten<br />
+			Seht! Über die Himmel<br />
+			Schien ein heiliges Licht.
+		</p>
+
+		{@render chorus()}
+
+		<h2>Vers 2</h2>
+		<p>
+			The shepherds feared and trembled<br />
+			When, lo! Above the Earth<br />
+			Rang out the angel chorus<br />
+			That hailed our Savior‘s birth.
+		</p>
+		<p class="italic mt-2 mb-4">
+			Die Hirten zitterten und fürchteten sich<br>
+			Als, Sieh! über der Erde<br>
+			Der Engel Chor erklang<br>
+			Der die Geburt des Retters bejubelte.
+		</p>
+
+		{@render chorus()}
+
+		<h2>Vers 3</h2>
+		<p>
+			Down in a lowly manger<br />
+			the humble Christ was born<br />
+			and God sent us salvation<br />
+			that blessed Christmas morn.
+		</p>
+		<p class="italic mt-2 mb-4">
+			In einer einfachen Krippe<br>
+			Wurde der demütige Christus geboren<br>
+			Und Gott schickte uns Erlösung<br>
+			An diesem gesegneten<br>
+			Weihnachtsmorgen.
+		</p>
+		
+		{@render chorus()}
+		{@render chorus()}
+
+		<p class="ccli mt-4">
+			John W. Work Jr.<br>
+			Words: Public Domain<br>
+			Music: Public Domain<br>
+			CCLI-Liednummer 29080
+		</p>
 	</details>
 
 	<details>
@@ -48,8 +127,8 @@
 			Er kommt in der Nacht,<br />
 			Findet jeden, der wacht.<br />
 			Er kommt in die Welt<br />
-			Und er schlägt auf sein Zelt unter uns.<br/>
-			<br/>
+			Und er schlägt auf sein Zelt unter uns.<br />
+			<br />
 			Ehre sei Gott in der Höhe,<br />
 			Er steigt hinab in die Tiefe.<br />
 			Ehre sei Gott, der uns seinen Frieden bringt.
@@ -70,8 +149,8 @@
 			Er kommt in der Nacht,<br />
 			Findet jeden, der wacht.<br />
 			Er kommt in die Welt<br />
-			Und er schlägt auf sein Zelt unter uns.<br/>
-			<br/>
+			Und er schlägt auf sein Zelt unter uns.<br />
+			<br />
 			Ehre sei Gott in der Höhe,<br />
 			Er steigt hinab in die Tiefe.<br />
 			Ehre sei Gott, der uns seinen Frieden bringt.<br /><br />
@@ -94,7 +173,7 @@
 			Ehre sei Gott!
 		</p>
 		<p class="ccli">
-			Albert Frey<br/>
+			Albert Frey<br />
 			© 2010 FREYKLANG (Verwaltet von Gerth Medien)
 		</p>
 	</details>
@@ -154,16 +233,16 @@
 			Emmanuel. Emmanuel. Emmanuel.
 		</p>
 		<p class="ccli">
-			Hubert Pankratz | Reuben Morgan<br/>
-			© 2005 Hillsong Music Publishing<br/>
+			Hubert Pankratz | Reuben Morgan<br />
+			© 2005 Hillsong Music Publishing<br />
 			Australia (Verwaltet von Universal Music Publishing Ltd)
 		</p>
 	</details>
 
 	<details>
-		<summary>O du fröhliche o du selige</summary>
+		<summary>O du fröhliche</summary>
 		<h2>Vers 1</h2>
-		<p>
+		<p class="mb-4">
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Welt ging verloren,<br />
@@ -171,7 +250,7 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 2</h2>
-		<p>
+		<p class="mb-4">
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Christ ist erschienen,<br />
@@ -179,7 +258,7 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 3</h2>
-		<p>
+		<p class="mb-4">
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Himmlische Heere<br />
@@ -187,8 +266,8 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<p class="ccli">
-			Heinrich Holzschuher<br/>
-			Johann Gottfried Herder<br/>
+			Heinrich Holzschuher<br />
+			Johann Gottfried Herder<br />
 			Johannes Daniel Falk<br />
 			CCLI-Liednummer 4340270<br />
 			CCLI-Lizenznummer 1879459
@@ -208,6 +287,7 @@
 	h2 {
 		font-size: max(1.4em, 3.4vw);
 		text-decoration: underline;
+		font-weight: bold;
 	}
 	p {
 		font-size: max(1.2em, 3.4vw);

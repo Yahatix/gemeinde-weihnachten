@@ -1,5 +1,5 @@
 <div>
-	<details>
+	<!-- <details>
 		<summary>Tochter Zion freue dich</summary>
 		<h2>Vers 1</h2>
 		<p>
@@ -34,9 +34,9 @@
 			CCLI-Liednummer 4339384<br />
 			CCLI-Lizenznummer 1879459
 		</p>
-	</details>
+	</details> -->
 
-	<details>
+	<!-- <details>
 		<summary>Das Wunder von Weihnachten</summary>
 		<h2>Strophe 1</h2>
 		<p>
@@ -99,9 +99,9 @@
 			Notenbearbeitung: Moritz Baer/ Thorsten Rheinschmidt<br />
 			© Adonia Verlag Deutschland, D-Karlsruhe / Musical: Simeon
 		</p>
-	</details>
+	</details> -->
 
-	<details>
+	<!-- <details>
 		<summary>Keiner hat einen Platz für euch</summary>
 		<h2>Refrain</h2>
 		<p>
@@ -159,8 +159,8 @@
 			© 1991 Musikverlag Klaus Gerth<br />
 			Vers 3 geändert.
 		</p>
-	</details>
-
+	</details> -->
+	<!-- 
 	<details>
 		<summary>Frieden für die Erde</summary>
 		<h2>Refrain:</h2>
@@ -207,12 +207,94 @@
 			Text und Musik: Heidi Klingberg<br />
 			© bibellesebund.de 2015
 		</p>
+	</details> -->
+
+	<details>
+		<summary>Engel bringen frohe Kunde</summary>
+		<p class="mb-4">
+			Engel bringen frohe Kunde allen Menschen weit und breit. Von den Bergen in der Runde schallt
+			es auch in unsere Zeit. Gloria in excelsis Deo, Gloria in excelsis Deo.
+		</p>
+		<p class="mb-4">
+			Sagt, ihr Hirten bei den Herden, was soll dieser Jubelsang? Will nun endlich Friede werden des
+			wir warten still und bang. Gloria in excelsis Deo, Gloria in excelsis Deo.
+		</p>
+		<p class="mb-4">
+			Lasst uns all zur Krippe eilen seht das Wunder, das geschah. Heut´ will sich der Himmel
+			teilen, Gott wird Mensch, Halleluja! Gloria in excelsis Deo, Gloria in excelsis Deo.
+		</p>
+		<p class="ccli">
+			Text: Johannes Haas (1966)<br />
+			Melodie: Frankreich<br />
+			CCLI-Nr.: 4339638
+		</p>
 	</details>
 
 	<details>
-		<summary>O du fröhliche o du selige</summary>
-		<h2>Vers 1</h2>
+		<summary>Ein kleiner Stall</summary>
+		<h2>Strophe 1</h2>
 		<p>
+			Ein kleiner Stall, er steht ganz leer, dort hinten auf dem Feld. Hier wird das Lamm
+			vorübergehend heimlich abgestellt. Der kleine Stall ist ideal, hier kommt kein Mensch vorbei.
+			Dort findet niemand unser Schaf, hier wird es sicher sein.
+		</p>
+		<h2>Refrain</h2>
+		<p>
+			Bald sind wir reich. Bald fließt das Geld und dann gehört uns diese Welt! Bald sind wir reich.
+			Und jeder weiß: Es ist nicht gut, was wir hier tun.
+		</p>
+		<h2>Strophe 2</h2>
+		<p>
+			Der kleine Stall ist gut für uns, er liegt auch ganz zentral und ziemlich nah bei Bethlehem.
+			Das ist doch genial! Wir suchen einen Käufer auf dem Markt von Bethlehem. Bis dahin hat das
+			Lamm es hier doch wirklich sehr bequem.
+		</p>
+	</details>
+
+	<details>
+		<summary>Frieden</summary>
+		<p class="mb-4">
+			Seht ihr die vielen Engel hier? Das kann doch gar nicht sein! Und meinen sie echt dich und
+			mich und laden sie uns ein?
+		</p>
+		<p class="mb-4">
+			Frieden auf Erden soll es jetzt werden. Frieden. Frieden. Und alle Menschen sollen sich
+			freuen. Frieden. Frieden.
+		</p>
+		<p class="mb-4">
+			Wir sollen zu der Krippe gehn in diesen alten Stall. Das kann doch gar nicht gut ausgehn.Oh
+			nein, auf keinen Fall!
+		</p>
+		<p>
+			Was hat das zu bedeuten? Warum ist die Nacht so hell? Das schauen wir uns näher an. Kommt mit,
+			wir laufen schnell.
+		</p>
+	</details>
+
+	<details>
+		<summary>Endlich Weihnachten</summary>
+		<p class="mb-4">
+			Wir sitzen jetzt am gleichen Tisch, wir haben uns verziehn. Der Ärger ist wie weggewischt.
+			Jetzt ist es nicht mehr schlimm.
+		</p>
+		<p class="mb-4">
+			Halleluja, Halleluja! Jetzt ist endlich Weihnachten. Jesus ist für uns geboren, was ist das
+			für ein Geschenk!
+		</p>
+		<p class="mb-4">
+			Versöhnung und Barmherzigkeit, das schenkt uns dieses Kind. Wir können wieder freundlich sein,
+			wenn wir zusammen sind.
+		</p>
+		<p>
+			Wir haben hier im Stall gelernt, was echte Liebe ist. In dunkler Nacht erstrahlt ein Stern,
+			weil Gott uns nicht vergisst.
+		</p>
+	</details>
+
+	<details>
+		<summary>O du fröhliche</summary>
+		<h2>Vers 1</h2>
+		<p class="mb-4">
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Welt ging verloren,<br />
@@ -220,7 +302,7 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 2</h2>
-		<p>
+		<p class="mb-4">
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Christ ist erschienen,<br />
@@ -228,7 +310,7 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 3</h2>
-		<p>
+		<p class="mb-4">
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Himmlische Heere<br />
@@ -236,8 +318,8 @@
 			Freue, freue dich, o Christenheit!
 		</p>
 		<p class="ccli">
-			Heinrich Holzschuher<br/>
-			Johann Gottfried Herder<br/>
+			Heinrich Holzschuher<br />
+			Johann Gottfried Herder<br />
 			Johannes Daniel Falk<br />
 			CCLI-Liednummer 4340270<br />
 			CCLI-Lizenznummer 1879459
