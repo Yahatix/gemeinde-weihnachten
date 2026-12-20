@@ -67,7 +67,6 @@
 					setzt. Mit deiner Spende unterstützt du ganz praktisch mehr Lebensfreude, Begegnung und
 					Inklusion.
 				</p>
-				<p class="donation-note">Für eine Spendenbescheinigung bitte Adresse angeben.</p>
 			</div>
 		</section>
 	</div>
