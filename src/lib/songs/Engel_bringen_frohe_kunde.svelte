@@ -54,27 +54,3 @@
 		Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
 	</p>
 </details>
-
-<style>
-	details {
-		text-decoration: none;
-		margin: 0.5rem 0;
-		padding: 0.5rem;
-		text-align: center;
-	}
-	summary {
-		font-size: max(2em, 5vw);
-	}
-	h2 {
-		font-size: max(1.4em, 3.4vw);
-		text-decoration: underline;
-		font-weight: bold;
-	}
-	p {
-		font-size: max(1.2em, 3.4vw);
-	}
-	.ccli {
-		font-size: 12px;
-		font-style: italic;
-	}
-</style>

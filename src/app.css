@@ -1,14 +1,402 @@
 @import 'tailwindcss';
 
-@layer base {
-	html,
-	body {
-		background-color: rgb(92, 20, 18);
+:root {
+	--bg-deep: #250709;
+	--bg-mid: #5c1412;
+	--bg-glow: #8d2c23;
+	--cream: #fff8ed;
+	--cream-muted: rgba(255, 244, 228, 0.72);
+	--gold: #f2d09a;
+	--gold-soft: rgba(242, 208, 154, 0.32);
+	--card: rgba(255, 245, 230, 0.075);
+	--card-open: rgba(255, 245, 230, 0.12);
+	--card-border: rgba(255, 230, 200, 0.18);
+	--serif: Georgia, 'Times New Roman', serif;
+	--sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html {
+	color-scheme: dark;
+	background-color: var(--bg-deep);
+}
+
+body {
+	margin: 0;
+	min-height: 100svh;
+	min-height: 100dvh;
+	background-color: var(--bg-deep);
+	background-image:
+		radial-gradient(circle at 50% -10%, var(--bg-glow) 0%, transparent 55%),
+		linear-gradient(180deg, #3a0d0f 0%, var(--bg-mid) 48%, var(--bg-deep) 100%);
+	background-repeat: no-repeat;
+	background-size:
+		100% 100%,
+		100% 100%;
+	color: var(--cream);
+	font-family: var(--sans);
+	font-size: 16px;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+	-webkit-tap-highlight-color: transparent;
+}
+
+a {
+	color: inherit;
+}
+
+.eyebrow {
+	margin: 0 0 0.55rem;
+	color: var(--gold);
+	font-size: 0.72rem;
+	font-weight: 600;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+	text-align: center;
+}
+
+/* Startseite */
+
+.home {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100svh;
+	min-height: 100dvh;
+	padding: calc(2rem + env(safe-area-inset-top)) 1.25rem calc(2rem + env(safe-area-inset-bottom));
+}
+
+.home-inner {
+	width: 100%;
+	max-width: 46rem;
+	text-align: center;
+}
+
+.home-header {
+	margin-bottom: 2.25rem;
+}
+
+.home h1 {
+	margin: 0;
+	font-family: var(--serif);
+	font-size: clamp(2.1rem, 10.5vw, 4.25rem);
+	font-weight: 400;
+	line-height: 1.02;
+	letter-spacing: 0.01em;
+	text-wrap: balance;
+	overflow-wrap: break-word;
+}
+
+.home-subtitle {
+	margin: 0.9rem 0 0;
+	color: var(--cream-muted);
+	font-size: clamp(1rem, 4.2vw, 1.15rem);
+	letter-spacing: 0.02em;
+}
+
+.service-links {
+	display: grid;
+	gap: 0.9rem;
+	max-width: 34rem;
+	margin: 0 auto;
+}
+
+.service-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.15rem;
+	padding: 1.35rem 4rem 1.35rem 1.45rem;
+	border: 1px solid rgba(255, 255, 255, 0.55);
+	border-radius: 1.2rem;
+	background: linear-gradient(145deg, #fffaf0 0%, #f1e0c6 100%);
+	color: #4a1214;
+	text-align: left;
+	text-decoration: none;
+	box-shadow:
+		0 16px 40px rgba(0, 0, 0, 0.26),
+		inset 0 1px 0 rgba(255, 255, 255, 0.9);
+	touch-action: manipulation;
+	-webkit-tap-highlight-color: transparent;
+	transition:
+		transform 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.service-card:active {
+	transform: scale(0.985);
+	box-shadow:
+		0 10px 26px rgba(0, 0, 0, 0.28),
+		inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+@media (hover: hover) {
+	.service-card:hover {
+		transform: translateY(-3px);
+		box-shadow:
+			0 22px 48px rgba(0, 0, 0, 0.32),
+			inset 0 1px 0 rgba(255, 255, 255, 0.9);
+	}
+}
+
+.service-card:focus-visible {
+	outline: 3px solid var(--gold);
+	outline-offset: 4px;
+}
+
+.service-card-label {
+	color: #8a4b3e;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+.service-card-time {
+	font-family: var(--serif);
+	font-size: clamp(1.7rem, 7vw, 2.15rem);
+	line-height: 1.15;
+}
+
+.service-card-hint {
+	margin-top: 0.45rem;
+	color: #7a4a3d;
+	font-size: 0.82rem;
+}
+
+.service-card-arrow {
+	position: absolute;
+	top: 50%;
+	right: 1.1rem;
+	display: grid;
+	place-items: center;
+	width: 2.1rem;
+	height: 2.1rem;
+	border-radius: 999px;
+	background: #5c1412;
+	color: #fff8ed;
+	font-size: 1rem;
+	transform: translateY(-50%);
+	transition: transform 0.2s ease;
+}
+
+@media (hover: hover) {
+	.service-card:hover .service-card-arrow {
+		transform: translate(2px, -50%);
+	}
+}
+
+/* Liedseiten */
+
+.service-page {
+	width: 100%;
+	max-width: 46rem;
+	margin: 0 auto;
+	padding: calc(1.15rem + env(safe-area-inset-top)) max(1.05rem, env(safe-area-inset-right))
+		calc(3rem + env(safe-area-inset-bottom)) max(1.05rem, env(safe-area-inset-left));
+}
+
+.page-header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: 1.6rem;
+	text-align: center;
+}
+
+.back-link {
+	align-self: flex-start;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	min-height: 44px;
+	margin-bottom: 1.15rem;
+	padding: 0.55rem 0.9rem;
+	border: 1px solid var(--card-border);
+	border-radius: 999px;
+	background: rgba(255, 245, 230, 0.06);
+	color: var(--cream);
+	font-size: 0.88rem;
+	font-weight: 500;
+	text-decoration: none;
+	touch-action: manipulation;
+	transition: color 0.15s ease;
+}
+
+.back-link:active {
+	background: rgba(255, 245, 230, 0.12);
+}
+
+@media (hover: hover) {
+	.back-link:hover {
+		color: var(--gold);
+	}
+}
+
+.back-link:focus-visible {
+	outline: 2px solid var(--gold);
+	outline-offset: 3px;
+}
+
+.page-header h1 {
+	margin: 0.1rem 0 0.55rem;
+	font-family: var(--serif);
+	font-size: clamp(2rem, 8vw, 2.75rem);
+	font-weight: 400;
+	line-height: 1.08;
+}
+
+.time-pill {
+	display: inline-block;
+	margin: 0;
+	padding: 0.3rem 0.9rem;
+	border: 1px solid var(--gold-soft);
+	border-radius: 999px;
+	background: rgba(242, 208, 154, 0.12);
+	color: var(--gold);
+	font-size: 0.85rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+}
+
+.service-page details {
+	margin-bottom: 0.85rem;
+	border: 1px solid var(--card-border);
+	border-radius: 1rem;
+	background: var(--card);
+	overflow: hidden;
+	scroll-margin-top: calc(1rem + env(safe-area-inset-top));
+	transition:
+		background 0.2s ease,
+		border-color 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.service-page details[open] {
+	border-color: rgba(242, 208, 154, 0.3);
+	background: var(--card-open);
+	box-shadow: 0 12px 34px rgba(0, 0, 0, 0.2);
+}
+
+.service-page summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	min-height: 3.6rem;
+	padding: 1rem 1.15rem;
+	cursor: pointer;
+	list-style: none;
+	color: var(--cream);
+	font-family: var(--serif);
+	font-size: clamp(1.12rem, 4.7vw, 1.3rem);
+	line-height: 1.3;
+	text-align: left;
+	touch-action: manipulation;
+	-webkit-tap-highlight-color: transparent;
+	user-select: none;
+}
+
+.service-page summary::-webkit-details-marker {
+	display: none;
+}
+
+.service-page summary::after {
+	content: '';
+	flex: 0 0 auto;
+	width: 0.55rem;
+	height: 0.55rem;
+	margin-right: 0.2rem;
+	border-right: 2px solid var(--gold);
+	border-bottom: 2px solid var(--gold);
+	transform: rotate(45deg) translateY(-1px);
+	transition: transform 0.2s ease;
+}
+
+.service-page details[open] > summary::after {
+	transform: rotate(225deg) translateY(-1px);
+}
+
+.service-page summary:active {
+	background: rgba(255, 245, 230, 0.04);
+}
+
+@media (hover: hover) {
+	.service-page summary:hover {
+		background: rgba(255, 245, 230, 0.04);
+	}
+}
+
+.service-page summary:focus-visible {
+	outline: 2px solid var(--gold);
+	outline-offset: -2px;
+}
+
+.service-page details > h2,
+.service-page details > p {
+	margin-right: 1.15rem;
+	margin-left: 1.15rem;
+	text-align: center;
+}
+
+.service-page details > h2 {
+	margin-top: 1.35rem;
+	margin-bottom: 0.3rem;
+	color: var(--gold);
+	font-family: var(--sans);
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+.service-page details > summary + h2 {
+	margin-top: 1.05rem;
+}
+
+.service-page details > p {
+	margin-top: 0;
+	margin-bottom: 1rem;
+	color: var(--cream);
+	font-size: clamp(1.06rem, 4.5vw, 1.2rem);
+	line-height: 1.68;
+}
+
+.service-page details > p.ccli {
+	margin-top: 1.35rem;
+	margin-bottom: 1.1rem;
+	padding-top: 0.8rem;
+	border-top: 1px solid rgba(255, 230, 200, 0.14);
+	color: var(--cream-muted);
+	font-size: 0.72rem;
+	font-style: italic;
+	line-height: 1.55;
+}
+
+.service-page details[open] > :not(summary) {
+	animation: song-fade 0.22s ease-out;
+}
+
+@keyframes song-fade {
+	from {
+		opacity: 0;
+		transform: translateY(-4px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.service-card,
+	.service-card-arrow,
+	.service-page details,
+	.service-page summary::after {
+		transition: none;
 	}
 
-	body {
-		color: white;
-		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-		font-size: 10px;
+	.service-page details[open] > :not(summary) {
+		animation: none;
 	}
 }

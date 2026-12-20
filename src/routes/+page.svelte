@@ -1,18 +1,24 @@
-<div class="flex w-full items-center justify-center">
-	<div class="flex h-screen w-4/5 flex-col items-center justify-center">
-		<a
-			href="/godi-1"
-			class="mb-4 rounded-full bg-slate-300 p-4 text-center text-2xl font-semibold text-black shadow-lg shadow-slate-400"
-		>
-			<span class="whitespace-nowrap">Gottesdienst 1</span>
-			<span class="whitespace-nowrap">(15:30 Uhr)</span>
-		</a>
-		<a
-			href="/godi-2"
-			class="rounded-full bg-slate-300 p-4 text-center text-2xl font-semibold text-black shadow-lg shadow-slate-400"
-		>
-			<span class="whitespace-nowrap">Gottesdienst 2</span>
-			<span class="whitespace-nowrap">(17:30 Uhr)</span>
-		</a>
+<main class="home">
+	<div class="home-inner">
+		<header class="home-header">
+			<p class="eyebrow">Heiligabend am Viadukt</p>
+			<h1>Weihnachten<br />im Dreschschuppen</h1>
+			<p class="home-subtitle">Liedtexte &amp; Informationen</p>
+		</header>
+
+		<nav class="service-links" aria-label="Gottesdienste">
+			<a class="service-card" href="/godi-1">
+				<span class="service-card-label">Gottesdienst 1</span>
+				<span class="service-card-time">15:30 Uhr</span>
+				<span class="service-card-hint">Liedtexte öffnen</span>
+				<span class="service-card-arrow" aria-hidden="true">→</span>
+			</a>
+			<a class="service-card" href="/godi-2">
+				<span class="service-card-label">Gottesdienst 2</span>
+				<span class="service-card-time">17:30 Uhr</span>
+				<span class="service-card-hint">Liedtexte öffnen</span>
+				<span class="service-card-arrow" aria-hidden="true">→</span>
+			</a>
+		</nav>
 	</div>
-</div>
+</main>
