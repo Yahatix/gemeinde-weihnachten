@@ -139,10 +139,10 @@
 		</p>
 		<h2>Bridge</h2>
 		<p class="mb-4">
-			Heilig Heilig, Gott allmächtig,<br />
+			I: Heilig Heilig, Gott allmächtig,<br />
 			Keiner ist wie du.<br />
 			Heilig Heilig, Gott allmächtig,<br />
-			Keiner ist wie du.
+			Keiner ist wie du. :I
 		</p>
 		<h2>Chorus</h2>
 		<p class="mb-4">
@@ -152,11 +152,7 @@
 			Emmanuel.
 		</p>
 		<h2>Ending</h2>
-		<p class="mb-4">
-			Emmanuel, Emmanuel, Emmanuel.<br />
-			Emmanuel, Emmanuel, Emmanuel.<br />
-			Emmanuel, Emmanuel, Emmanuel.
-		</p>
+		<p class="mb-4">I: Emmanuel :I</p>
 		<p class="ccli">
 			Hubert Pankratz | Reuben Morgan<br />
 			© 2005 Hillsong Music Publishing Australia<br />
