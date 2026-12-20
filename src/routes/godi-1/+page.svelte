@@ -213,64 +213,99 @@
 		</p>
 	</details> -->
 
+	<EngelBringenFroheKunde />
+
 	<details>
-		<summary>Ein kleiner Stall</summary>
-		<h2>Strophe 1</h2>
+		<summary>In das Dunkel dieser Welt</summary>
+		<h2>Vers 1</h2>
 		<p class="mb-4">
-			Ein kleiner Stall, er steht ganz leer, dort hinten auf dem Feld. Hier wird das Lamm
-			vorübergehend heimlich abgestellt. Der kleine Stall ist ideal, hier kommt kein Mensch vorbei.
-			Dort findet niemand unser Schaf, hier wird es sicher sein.
+			In das Dunkel dieser Welt<br />
+			scheint zur heil‘gen Nacht ein Licht.<br />
+			Engel rufen, Hirten jubeln,<br />
+			Gottes Lieb‘ die Nacht durchbricht.
 		</p>
-		<h2>Refrain</h2>
+		<h2>Chorus</h2>
 		<p class="mb-4">
-			Bald sind wir reich. Bald fließt das Geld und dann gehört uns diese Welt! Bald sind wir reich.
-			Und jeder weiß: Es ist nicht gut, was wir hier tun.
+			Triumphieret ihr Nationen,<br />
+			Erd und Himmel singt den Ton.<br />
+			Jesus Christus ist geboren,<br />
+			schaut den Retter Gottes Sohn.<br />
+			Jesus Christus ist geboren,<br />
+			schaut den Retter Gottes Sohn.
 		</p>
-		<h2>Strophe 2</h2>
-		<p>
-			Der kleine Stall ist gut für uns, er liegt auch ganz zentral und ziemlich nah bei Bethlehem.
-			Das ist doch genial! Wir suchen einen Käufer auf dem Markt von Bethlehem. Bis dahin hat das
-			Lamm es hier doch wirklich sehr bequem.
+		<h2>Vers 2</h2>
+		<p class="mb-4">
+			Jede Angst der Hoffnung weichet,<br />
+			Sonne der Gerechtigkeit.<br />
+			Du verbleibst mit deiner Liebe,<br />
+			hier in unsrer Erdenzeit.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Triumphieret ihr Nationen,<br />
+			Erd und Himmel singt den Ton.<br />
+			Jesus Christus ist geboren,<br />
+			schaut den Retter Gottes Sohn.<br />
+			Jesus Christus ist geboren,<br />
+			schaut den Retter Gottes Sohn.
+		</p>
+		<h2>Vers 3</h2>
+		<p class="mb-4">
+			Lob verbleib auf unsren Lippen,<br />
+			bis ein jeder es gehört.<br />
+			Göttlich Licht strahl in uns weiter,<br />
+			dass der Glanz sich stets vermehrt.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Triumphieret ihr Nationen,<br />
+			Erd und Himmel singt den Ton.<br />
+			Jesus Christus ist geboren,<br />
+			schaut den Retter Gottes Sohn.<br />
+			Jesus Christus ist geboren,<br />
+			schaut den Retter Gottes Sohn.
+		</p>
+		<p class="ccli">
+			Autoren: Charles Wesley | Ninoz Klaudius<br />
+			© Licht-von-Bote-Publishing<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
 		</p>
 	</details>
 
 	<details>
-		<summary>Frieden</summary>
+		<summary>Sein Haus</summary>
+		<h2>Vers 1</h2>
 		<p class="mb-4">
-			Seht ihr die vielen Engel hier? Das kann doch gar nicht sein! Und meinen sie echt dich und
-			mich und laden sie uns ein?
+			Komm, so wie du bist.<br />
+			Komm in Lumpen, komm im Schlips.<br />
+			Komm ins helle Licht,<br />
+			der Vater selbst erwartet dich.
 		</p>
+		<h2>Chorus</h2>
 		<p class="mb-4">
-			Frieden auf Erden soll es jetzt werden. Frieden. Frieden. Und alle Menschen sollen sich
-			freuen. Frieden. Frieden.
+			Sein Haus ist voller Freude.<br />
+			Sein Haus ist voll Musik.<br />
+			Hier ist ein Ort des Friedens,<br />
+			hier findest du das Glück.
 		</p>
+		<h2>Vers 2</h2>
 		<p class="mb-4">
-			Wir sollen zu der Krippe gehn in diesen alten Stall. Das kann doch gar nicht gut ausgehn.Oh
-			nein, auf keinen Fall!
+			Egal, wie arm du bist.<br />
+			Gott feiert heut‘ ein Fest für dich.<br />
+			Er hat dich sehr vermisst.<br />
+			Sei fröhlich, sing und tanz und iss.
 		</p>
-		<p>
-			Was hat das zu bedeuten? Warum ist die Nacht so hell? Das schauen wir uns näher an. Kommt mit,
-			wir laufen schnell.
-		</p>
-	</details>
-
-	<details>
-		<summary>Endlich Weihnachten</summary>
+		<h2>Chorus</h2>
 		<p class="mb-4">
-			Wir sitzen jetzt am gleichen Tisch, wir haben uns verziehn. Der Ärger ist wie weggewischt.
-			Jetzt ist es nicht mehr schlimm.
+			Sein Haus ist voller Freude.<br />
+			Sein Haus ist voll Musik.<br />
+			Hier ist ein Ort des Friedens,<br />
+			hier findest du das Glück.
 		</p>
-		<p class="mb-4">
-			Halleluja, Halleluja! Jetzt ist endlich Weihnachten. Jesus ist für uns geboren, was ist das
-			für ein Geschenk!
-		</p>
-		<p class="mb-4">
-			Versöhnung und Barmherzigkeit, das schenkt uns dieses Kind. Wir können wieder freundlich sein,
-			wenn wir zusammen sind.
-		</p>
-		<p>
-			Wir haben hier im Stall gelernt, was echte Liebe ist. In dunkler Nacht erstrahlt ein Stern,
-			weil Gott uns nicht vergisst.
+		<p class="ccli">
+			Autor: Lothar Kosse<br />
+			© 1995 Praize Republic<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
 		</p>
 	</details>
 
@@ -281,7 +316,7 @@
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Welt ging verloren,<br />
-			Christ ist geboren.<br />
+			Christ ist geboren:<br />
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 2</h2>
@@ -289,7 +324,7 @@
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Christ ist erschienen,<br />
-			uns zu versühnen.<br />
+			uns zu versühnen:<br />
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 3</h2>
@@ -297,15 +332,13 @@
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Himmlische Heere<br />
-			jauchzen dir Ehre.<br />
+			jauchzen dir Ehre:<br />
 			Freue, freue dich, o Christenheit!
 		</p>
 		<p class="ccli">
-			Heinrich Holzschuher<br />
-			Johann Gottfried Herder<br />
-			Johannes Daniel Falk<br />
-			CCLI-Liednummer 4340270<br />
-			CCLI-Lizenznummer 1879459
+			Heinrich Holzschuher | Johann Gottfried Herder | Johannes Daniel Falk<br />
+			© Words: Public Domain; Music: Public Domain<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
 		</p>
 	</details>
 </div>

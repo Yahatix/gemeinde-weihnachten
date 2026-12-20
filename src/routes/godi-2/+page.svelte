@@ -31,211 +31,47 @@
 	</details> -->
 
 	<details>
-		<summary>Go tell it on the mountain</summary>
-		<h3 class="no-underline">Es wird nur die Englische variante gesungen</h3>
-		{#snippet chorus()}
-			<h2>Chorus</h2>
-			<p>
-				Go, tell it on the mountain,<br />
-				over the hills and everywhere.<br />
-				Go, tell it on the mountain,<br />
-				that Jesus Christ is born.
-			</p>
-			<p class="mt-2 mb-4 italic">
-				Kommt, ruft es von den Bergen<br />
-				Über die Hügel und überall<br />
-				Kommt, ruft es von den Bergen<br />
-				Dass Jesus Christus geboren wurde.
-			</p>
-		{/snippet}
-
-		{@render chorus()}
-
+		<summary>Hört der Engel helle Lieder</summary>
 		<h2>Vers 1</h2>
-		<p>
-			While shepherds kept their watching<br />
-			o´er silent flocks by night<br />
-			Behold throughout the heavens<br />
-			there shone a holy light.
+		<p class="mb-4">
+			Hört der Engel helle Lieder,<br />
+			klingen das weite Feld entlang.<br />
+			Und die Berge hallen wider<br />
+			von des Himmels Lobgesang.
 		</p>
-		<p class="mt-2 mb-4 italic">
-			Während die Hirten nachts ihre Wache<br />
-			Über stille Herden hielten<br />
-			Seht! Über die Himmel<br />
-			Schien ein heiliges Licht.
+		<h2>Refrain</h2>
+		<p class="mb-4">
+			Gloria, in excelsis Deo!<br />
+			Gloria, in excelsis Deo!
 		</p>
-
-		{@render chorus()}
-
 		<h2>Vers 2</h2>
-		<p>
-			The shepherds feared and trembled<br />
-			When, lo! Above the Earth<br />
-			Rang out the angel chorus<br />
-			That hailed our Savior‘s birth.
+		<p class="mb-4">
+			Hirten, warum wird gesungen,<br />
+			Sagt mir doch eures Jubels Grund!<br />
+			Welch ein Sieg ward denn errungen,<br />
+			den uns die Chöre machen kund?
 		</p>
-		<p class="mt-2 mb-4 italic">
-			Die Hirten zitterten und fürchteten sich<br />
-			Als, Sieh! über der Erde<br />
-			Der Engel Chor erklang<br />
-			Der die Geburt des Retters bejubelte.
+		<h2>Refrain</h2>
+		<p class="mb-4">
+			Gloria, in excelsis Deo!<br />
+			Gloria, in excelsis Deo!
 		</p>
-
-		{@render chorus()}
-
 		<h2>Vers 3</h2>
-		<p>
-			Down in a lowly manger<br />
-			the humble Christ was born<br />
-			and God sent us salvation<br />
-			that blessed Christmas morn.
-		</p>
-		<p class="mt-2 mb-4 italic">
-			In einer einfachen Krippe<br />
-			Wurde der demütige Christus geboren<br />
-			Und Gott schickte uns Erlösung<br />
-			An diesem gesegneten<br />
-			Weihnachtsmorgen.
-		</p>
-
-		{@render chorus()}
-		{@render chorus()}
-
-		<p class="ccli mt-4">
-			John W. Work Jr.<br />
-			Words: Public Domain<br />
-			Music: Public Domain<br />
-			CCLI-Liednummer 29080
-		</p>
-	</details>
-
-	<details>
-		<summary>Er Kommt</summary>
-		<h2>Vers 1</h2>
 		<p class="mb-4">
-			Auf den Flügeln des Windes,<br />
-			Auf den Wolken kommt er.<br />
-			In Gestalt eines Kindes, kommt der Herr.<br />
-			Er kam als der Erlöser,<br />
-			Er kommt in unsre Zeit.<br />
-			Er wird kommen in großer Herrlichkeit.
+			Sie verkünden uns mit Schalle,<br />
+			dass der Erlöser nun erschien,<br />
+			dankbar singen sie heut alle<br />
+			an diesem Fest und grüßen ihn.
 		</p>
-		<h2>Chorus</h2>
+		<h2>Refrain</h2>
 		<p class="mb-4">
-			Er kommt durch die Zeit,<br />
-			Macht euch auf, seid bereit.<br />
-			Er kommt in der Nacht,<br />
-			Findet jeden, der wacht.<br />
-			Er kommt in die Welt<br />
-			Und er schlägt auf sein Zelt unter uns.<br />
-			<br />
-			Ehre sei Gott in der Höhe,<br />
-			Er steigt hinab in die Tiefe.<br />
-			Ehre sei Gott, der uns seinen Frieden bringt.
-		</p>
-		<h2>Vers 2</h2>
-		<p class="mb-4">
-			Er wohnt, wo man ihn einlässt,<br />
-			Vor der Tür klopft er an.<br />
-			Wo man ihn den Herrn sein lässt, kommt er an.<br />
-			Er will uns Leben geben,<br />
-			Wie ein Mahl, wie ein Fest.<br />
-			Und das Brot dieses Lebens ist er selbst.
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Er kommt durch die Zeit,<br />
-			Macht euch auf, seid bereit.<br />
-			Er kommt in der Nacht,<br />
-			Findet jeden, der wacht.<br />
-			Er kommt in die Welt<br />
-			Und er schlägt auf sein Zelt unter uns.<br />
-			<br />
-			Ehre sei Gott in der Höhe,<br />
-			Er steigt hinab in die Tiefe.<br />
-			Ehre sei Gott, der uns seinen Frieden bringt.<br /><br />
-			Ehre sei Gott in der Höhe,<br />
-			Er steigt hinab in die Tiefe.<br />
-			Ehre sei Gott, der uns seinen Frieden bringt.
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Er kommt durch die Zeit,<br />
-			Macht euch auf, seid bereit.<br />
-			Er kommt in der Nacht,<br />
-			Findet jeden, der wacht.<br />
-			Er kommt in die Welt<br />
-			Und er schlägt auf sein Zelt unter uns.<br />
-			<br />
-			Ehre sei Gott in der Höhe,<br />
-			Er steigt hinab in die Tiefe.<br />
-			Ehre sei Gott, der uns seinen Frieden bringt.<br />
-			Ehre sei Gott!
+			Gloria, in excelsis Deo!<br />
+			Gloria, in excelsis Deo!
 		</p>
 		<p class="ccli">
-			Albert Frey<br />
-			© 2010 FREYKLANG (Verwaltet von Gerth Medien)
-		</p>
-	</details>
-
-	<details>
-		<summary>Emmanuel</summary>
-		<h2>Vers 1</h2>
-		<p class="mb-4">
-			Heilig, heilig,<br />
-			ich will vor dir knien,<br />
-			mein König, Herr.<br />
-			Halleluja,<br />
-			denn du kamst zu uns<br />
-			und machst alles neu.
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Emmanuel, Gott mit uns,<br />
-			du lässt mich niemals los.<br />
-			Hirte und Herr, ja du wachst über mir,<br />
-			Emmanuel
-		</p>
-		<h2>Vers 2</h2>
-		<p class="mb-4">
-			Unbegreiflich,<br />
-			auch der kleinste Stern ist von dir gemacht.<br />
-			Dennoch liebst du und berufst du mich;<br />
-			ich will dir folgen, Herr.
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Emmanuel, Gott mit uns,<br />
-			du lässt mich niemals los.<br />
-			Hirte und Herr, ja du wachst über mir,<br />
-			Emmanuel
-		</p>
-		<h2>Bridge</h2>
-		<p class="mb-4">
-			Heilig, heilig,<br />
-			Gott allmächtig,<br />
-			keiner ist wie du.<br />
-			Heilig, heilig,<br />
-			Gott allmächtig,<br />
-			keiner ist wie du.
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Emmanuel, Gott mit uns,<br />
-			du lässt mich niemals los.<br />
-			Hirte und Herr, ja du wachst über mir,<br />
-			Emmanuel
-		</p>
-		<h2>Schluss</h2>
-		<p class="mb-4">
-			Emmanuel. Emmanuel. Emmanuel.<br />
-			Emmanuel. Emmanuel. Emmanuel.<br />
-			Emmanuel. Emmanuel. Emmanuel.
-		</p>
-		<p class="ccli">
-			Hubert Pankratz | Reuben Morgan<br />
-			© 2005 Hillsong Music Publishing<br />
-			Australia (Verwaltet von Universal Music Publishing Ltd)
+			Deutscher Text: Otto Abel (1954) nach<br />
+			„Les anges dans nos campagnes“ (Frankreich, 18. Jh.)<br />
+			© Verlag Merseburger, Kassel (Text)
 		</p>
 	</details>
 
@@ -246,7 +82,7 @@
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Welt ging verloren,<br />
-			Christ ist geboren.<br />
+			Christ ist geboren:<br />
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 2</h2>
@@ -254,7 +90,7 @@
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Christ ist erschienen,<br />
-			uns zu versühnen.<br />
+			uns zu versühnen:<br />
 			Freue, freue dich, o Christenheit!
 		</p>
 		<h2>Vers 3</h2>
@@ -262,15 +98,223 @@
 			O du fröhliche, o du selige,<br />
 			gnadenbringende Weihnachtszeit!<br />
 			Himmlische Heere<br />
-			jauchzen dir Ehre.<br />
+			jauchzen dir Ehre:<br />
 			Freue, freue dich, o Christenheit!
 		</p>
 		<p class="ccli">
-			Heinrich Holzschuher<br />
-			Johann Gottfried Herder<br />
-			Johannes Daniel Falk<br />
-			CCLI-Liednummer 4340270<br />
-			CCLI-Lizenznummer 1879459
+			Heinrich Holzschuher | Johann Gottfried Herder | Johannes Daniel Falk<br />
+			© Words: Public Domain; Music: Public Domain<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
+		</p>
+	</details>
+
+	<details>
+		<summary>Emmanuel</summary>
+		<h2>Vers 1</h2>
+		<p class="mb-4">
+			Heilig, heilig, ich will vor dir knien,<br />
+			mein König, Herr.<br />
+			Halleluja, denn du kamst zu uns<br />
+			und machst alles neu.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel.
+		</p>
+		<h2>Vers 2</h2>
+		<p class="mb-4">
+			Unbegreiflich, auch der kleinste Stern ist von dir gemacht.<br />
+			Dennoch liebst du und berufst du mich;<br />
+			Ich will dir folgen, Herr.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel.
+		</p>
+		<h2>Bridge</h2>
+		<p class="mb-4">
+			Heilig Heilig, Gott allmächtig,<br />
+			Keiner ist wie du.<br />
+			Heilig Heilig, Gott allmächtig,<br />
+			Keiner ist wie du.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel.
+		</p>
+		<h2>Ending</h2>
+		<p class="mb-4">
+			Emmanuel, Emmanuel, Emmanuel.<br />
+			Emmanuel, Emmanuel, Emmanuel.<br />
+			Emmanuel, Emmanuel, Emmanuel.
+		</p>
+		<p class="ccli">
+			Hubert Pankratz | Reuben Morgan<br />
+			© 2005 Hillsong Music Publishing Australia<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
+		</p>
+	</details>
+
+	<details>
+		<summary>Wenn wir Gott in der Höhe ehren</summary>
+		<h2>Vers 1</h2>
+		<p class="mb-4">
+			Es war Nacht und die Herde lag<br />
+			friedlich am Hang,<br />
+			und die Welt trug ein<br />
+			mondweiches Kleid.<br />
+			Aber wir hockten hier und die<br />
+			anderen dort und man hörte nur<br />
+			manchmal ein drohendes Wort.<br />
+			Denn grad zwischen uns hockte<br />
+			der Streit.<br />
+			Denn grad zwischen uns hockte<br />
+			der Streit.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Wenn wir Gott in der Höhe ehren,<br />
+			kehrt bei uns hier der Frieden ein.<br />
+			Wenn wir Gott in der Höhe ehren,<br />
+			wird auch Frieden auf Erden sein.
+		</p>
+		<h2>Vers 2</h2>
+		<p class="mb-4">
+			Keiner wusste mehr, worum man<br />
+			stritt, und auch ich wusste nur<br />
+			noch: im Recht waren wir.<br />
+			Und so starrten wir finster die<br />
+			anderen an, bis auf einmal der<br />
+			Himmel zu singen begann<br />
+			und bald klang dieses Lied auch<br />
+			in mir.<br />
+			und bald klang dieses Lied auch<br />
+			in mir.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Wenn wir Gott in der Höhe ehren,<br />
+			kehrt bei uns hier der Frieden ein.<br />
+			Wenn wir Gott in der Höhe ehren,<br />
+			wird auch Frieden auf Erden sein.
+		</p>
+		<h2>Vers 3</h2>
+		<p class="mb-4">
+			Alle rannten den Weg, den der<br />
+			Engel beschrieb; unser Ärger war<br />
+			halb schon verpufft.<br />
+			Und dann standen wir rings um<br />
+			das Kind und es nahm uns den<br />
+			Atem, wie nahe uns Gott darin<br />
+			kam<br />
+			und uns fehlte zum Streiten die<br />
+			Luft.<br />
+			und uns fehlte zum Streiten die<br />
+			Luft.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Wenn wir Gott in der Höhe ehren,<br />
+			kehrt bei uns hier der Frieden ein.<br />
+			Wenn wir Gott in der Höhe ehren,<br />
+			wird auch Frieden auf Erden sein.
+		</p>
+		<h2>Vers 4</h2>
+		<p class="mb-4">
+			Und wir rückten zusammen; der<br />
+			Kreis wurde klein um das Kind,<br />
+			um den Retter der Welt.<br />
+			Unsere Schultern und Arme<br />
+			berührten sich scheu,<br />
+			und wir spürten: es wird durch<br />
+			das Kind alles neu.<br />
+			Und das haben wir jedem erzählt.<br />
+			Und das haben wir jedem erzählt.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Wenn wir Gott in der Höhe ehren,<br />
+			kehrt bei uns hier der Frieden ein.<br />
+			Wenn wir Gott in der Höhe ehren,<br />
+			wird auch Frieden auf Erden sein.
+		</p>
+		<h2>Vers 5</h2>
+		<p class="mb-4">
+			Und so kehrten wir um. Unser<br />
+			Streit blieb im Stall,<br />
+			und der Friede zog mit uns nach<br />
+			Haus. „Gott sei Dank!“ sagte<br />
+			einer und summte das Lied.<br />
+			Wie aus einem Mund sangen wir<br />
+			anderen mit,<br />
+			und es schallte ins Dunkel hinaus.<br />
+			und es schallte ins Dunkel hinaus.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Wenn wir Gott in der Höhe ehren,<br />
+			kehrt bei uns hier der Frieden ein.<br />
+			Wenn wir Gott in der Höhe ehren,<br />
+			wird auch Frieden auf Erden sein.
+		</p>
+		<p class="ccli">
+			Autor: Manfred Siebald<br />
+			© 1987 Hänssler<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
+		</p>
+	</details>
+
+	<details>
+		<summary>Stille Nacht, Heilige Nacht</summary>
+		<h2>Vers 1</h2>
+		<p class="mb-4">
+			Stille Nacht! Heilige Nacht!<br />
+			Alles schläft, einsam wacht<br />
+			nur das traute hoch heilige Paar.<br />
+			Holder Knabe im lockigen Haar,<br />
+			schlaf in himmlischer Ruh',<br />
+			schlaf in himmlischer Ruh'!
+		</p>
+		<h2>Vers 2</h2>
+		<p class="mb-4">
+			Stille Nacht! Heilige Nacht!<br />
+			Gottes Sohn, o wie lacht<br />
+			lieb' aus deinem göttlichen Mund,<br />
+			da uns schlägt die rettende Stund':<br />
+			Christ in deiner Geburt.<br />
+			Christ in deiner Geburt.
+		</p>
+		<h2>Vers 3</h2>
+		<p class="mb-4">
+			Stille Nacht! Heilige Nacht!<br />
+			Die der Welt Heil gebracht,<br />
+			aus des Himmels goldenen Höh'n<br />
+			uns der Gnade Fülle lässt sehn:<br />
+			Jesu in Menschengestalt.<br />
+			Jesu in Menschengestalt.
+		</p>
+		<h2>Vers 4</h2>
+		<p class="mb-4">
+			Stille Nacht! Heilige Nacht!<br />
+			Hirten erst kundgemacht!<br />
+			Durch der Engel Halleluja<br />
+			tönt es laut von Ferne und Nah:<br />
+			Christ, der Retter ist da!<br />
+			Christ, der Retter ist da!
+		</p>
+		<p class="ccli">
+			Franz Xaver Gruber | Joseph Mohr<br />
+			© Words: Public Domain; Music: Public Domain<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
 		</p>
 	</details>
 </div>
