@@ -52,6 +52,23 @@
 				www.gemeinschaft-bietigheim.de
 				<span aria-hidden="true">→</span>
 			</a>
+
+			<div class="donation">
+				<h3>Spenden</h3>
+				<p>
+					Wenn du unsere Arbeit unterstützen möchtest, freuen wir uns über eine Spende – bar oder
+					bargeldlos. Die heutigen Spenden gehen je zur Hälfte an die Lebenshilfe Ludwigsburg und
+					unsere Kinder- und Jugendarbeit.
+				</p>
+				<p>
+					Die Lebenshilfe Ludwigsburg sammelt für die Anschaffung eines Rollfiets für die Besondere
+					Wohnform in Bietigheim-Bissingen. Dieses spezielle Fahrrad ermöglicht Menschen im
+					Rollstuhl gemeinsame Ausfahrten und schafft Teilhabe, wo Mobilität sonst oft Grenzen
+					setzt. Mit deiner Spende unterstützt du ganz praktisch mehr Lebensfreude, Begegnung und
+					Inklusion.
+				</p>
+				<p class="donation-note">Für eine Spendenbescheinigung bitte Adresse angeben.</p>
+			</div>
 		</section>
 	</div>
 </main>

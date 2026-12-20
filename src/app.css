@@ -259,6 +259,33 @@ a {
 	}
 }
 
+.donation {
+	margin-top: 1.5rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--card-border);
+}
+
+.donation h3 {
+	margin: 0 0 0.7rem;
+	font-family: var(--serif);
+	font-size: 1.35rem;
+	font-weight: 400;
+	text-align: center;
+}
+
+.about .donation p {
+	margin-bottom: 0.75rem;
+	font-size: 0.9rem;
+	line-height: 1.6;
+}
+
+.about .donation p.donation-note {
+	margin-bottom: 0;
+	font-size: 0.8rem;
+	font-style: italic;
+	text-align: center;
+}
+
 /* Liedseiten */
 
 .service-page {
