@@ -34,19 +34,19 @@
 		<summary>Go tell it on the mountain</summary>
 		<h3 class="no-underline">Es wird nur die Englische variante gesungen</h3>
 		{#snippet chorus()}
-		<h2>Chorus</h2>
-		<p>
-			Go, tell it on the mountain,<br />
-			over the hills and everywhere.<br />
-			Go, tell it on the mountain,<br />
-			that Jesus Christ is born.
-		</p>
-		<p class="italic  mt-2 mb-4">
-			Kommt, ruft es von den Bergen<br />
-			Über die Hügel und überall<br />
-			Kommt, ruft es von den Bergen<br />
-			Dass Jesus Christus geboren wurde.
-		</p>
+			<h2>Chorus</h2>
+			<p>
+				Go, tell it on the mountain,<br />
+				over the hills and everywhere.<br />
+				Go, tell it on the mountain,<br />
+				that Jesus Christ is born.
+			</p>
+			<p class="mt-2 mb-4 italic">
+				Kommt, ruft es von den Bergen<br />
+				Über die Hügel und überall<br />
+				Kommt, ruft es von den Bergen<br />
+				Dass Jesus Christus geboren wurde.
+			</p>
 		{/snippet}
 
 		{@render chorus()}
@@ -58,7 +58,7 @@
 			Behold throughout the heavens<br />
 			there shone a holy light.
 		</p>
-		<p class="italic mt-2 mb-4">
+		<p class="mt-2 mb-4 italic">
 			Während die Hirten nachts ihre Wache<br />
 			Über stille Herden hielten<br />
 			Seht! Über die Himmel<br />
@@ -74,10 +74,10 @@
 			Rang out the angel chorus<br />
 			That hailed our Savior‘s birth.
 		</p>
-		<p class="italic mt-2 mb-4">
-			Die Hirten zitterten und fürchteten sich<br>
-			Als, Sieh! über der Erde<br>
-			Der Engel Chor erklang<br>
+		<p class="mt-2 mb-4 italic">
+			Die Hirten zitterten und fürchteten sich<br />
+			Als, Sieh! über der Erde<br />
+			Der Engel Chor erklang<br />
 			Der die Geburt des Retters bejubelte.
 		</p>
 
@@ -90,21 +90,21 @@
 			and God sent us salvation<br />
 			that blessed Christmas morn.
 		</p>
-		<p class="italic mt-2 mb-4">
-			In einer einfachen Krippe<br>
-			Wurde der demütige Christus geboren<br>
-			Und Gott schickte uns Erlösung<br>
-			An diesem gesegneten<br>
+		<p class="mt-2 mb-4 italic">
+			In einer einfachen Krippe<br />
+			Wurde der demütige Christus geboren<br />
+			Und Gott schickte uns Erlösung<br />
+			An diesem gesegneten<br />
 			Weihnachtsmorgen.
 		</p>
-		
+
 		{@render chorus()}
 		{@render chorus()}
 
 		<p class="ccli mt-4">
-			John W. Work Jr.<br>
-			Words: Public Domain<br>
-			Music: Public Domain<br>
+			John W. Work Jr.<br />
+			Words: Public Domain<br />
+			Music: Public Domain<br />
 			CCLI-Liednummer 29080
 		</p>
 	</details>

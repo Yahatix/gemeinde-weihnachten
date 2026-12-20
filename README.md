@@ -16,6 +16,13 @@ npm create svelte@latest my-app
 
 ## Developing
 
+This project uses [devenv](https://devenv.sh). Enter the development
+environment with:
+
+```bash
+devenv shell
+```
+
 Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
 
 ```bash

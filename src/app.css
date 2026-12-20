@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@layer base {
+	html,
+	body {
+		background-color: rgb(92, 20, 18);
+	}
+
+	body {
+		color: white;
+		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		font-size: 10px;
+	}
+}
