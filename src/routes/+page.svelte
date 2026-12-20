@@ -20,5 +20,38 @@
 				<span class="service-card-arrow" aria-hidden="true">→</span>
 			</a>
 		</nav>
+
+		<section class="about" aria-labelledby="about-title">
+			<p class="eyebrow">Gemeinschaft Bietigheim</p>
+			<h2 id="about-title">Über uns</h2>
+			<p>
+				Wir sind eine lebendige christliche Gemeinde für die ganze Familie. Im Zentrum steht Jesus
+				Christus – unser Retter, unsere Hoffnung und unser Leben. Wir glauben, dass Glaube im Alltag
+				gelebt wird: ehrlich, gemeinschaftlich und relevant für heute.
+			</p>
+			<p>
+				In unserer offenen Gemeinschaft teilen wir Leben, unterstützen einander und wachsen
+				gemeinsam im Glauben. Für Kinder, Jugendliche und Konfirmanden, für Singles, Paare und
+				Familien gibt es vielfältige Angebote: inspirierende Gottesdienste, Kleingruppen, besondere
+				Events und gemeinsame Freizeiten.
+			</p>
+			<p>
+				Egal, wo du gerade im Leben oder im Glauben stehst – bei uns bist du herzlich willkommen!
+			</p>
+			<p>
+				Wir sind eine eigenständige Gemeinschaftsgemeinde innerhalb der Evangelischen Landeskirche
+				und Mitglied im Süddeutschen Gemeinschaftsverband e. V.
+			</p>
+			<p class="about-cta">Neugierig geworden? Dann schau vorbei:</p>
+			<a
+				class="about-link"
+				href="https://www.gemeinschaft-bietigheim.de"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				www.gemeinschaft-bietigheim.de
+				<span aria-hidden="true">→</span>
+			</a>
+		</section>
 	</div>
 </main>
