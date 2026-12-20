@@ -81,92 +81,6 @@
 			© Verlag Merseburger, Kassel (Text)
 		</p>
 	</details>
-
-	<details>
-		<summary>O du fröhliche</summary>
-		<h2>Vers 1</h2>
-		<p class="mb-4">
-			O du fröhliche, o du selige,<br />
-			gnadenbringende Weihnachtszeit!<br />
-			Welt ging verloren,<br />
-			Christ ist geboren:<br />
-			Freue, freue dich, o Christenheit!
-		</p>
-		<h2>Vers 2</h2>
-		<p class="mb-4">
-			O du fröhliche, o du selige,<br />
-			gnadenbringende Weihnachtszeit!<br />
-			Christ ist erschienen,<br />
-			uns zu versühnen:<br />
-			Freue, freue dich, o Christenheit!
-		</p>
-		<h2>Vers 3</h2>
-		<p class="mb-4">
-			O du fröhliche, o du selige,<br />
-			gnadenbringende Weihnachtszeit!<br />
-			Himmlische Heere<br />
-			jauchzen dir Ehre:<br />
-			Freue, freue dich, o Christenheit!
-		</p>
-		<p class="ccli">
-			Heinrich Holzschuher | Johann Gottfried Herder | Johannes Daniel Falk<br />
-			© Words: Public Domain; Music: Public Domain<br />
-			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
-		</p>
-	</details>
-
-	<details>
-		<summary>Emmanuel</summary>
-		<h2>Vers 1</h2>
-		<p class="mb-4">
-			Heilig, heilig, ich will vor dir knien,<br />
-			mein König, Herr.<br />
-			Halleluja, denn du kamst zu uns<br />
-			und machst alles neu.
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Emmanuel, Gott mit uns,<br />
-			du lässt mich niemals los.<br />
-			Hirte und Herr, ja du wachst über mir,<br />
-			Emmanuel.
-		</p>
-		<h2>Vers 2</h2>
-		<p class="mb-4">
-			Unbegreiflich, auch der kleinste Stern ist von dir gemacht.<br />
-			Dennoch liebst du und berufst du mich;<br />
-			Ich will dir folgen, Herr.
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Emmanuel, Gott mit uns,<br />
-			du lässt mich niemals los.<br />
-			Hirte und Herr, ja du wachst über mir,<br />
-			Emmanuel.
-		</p>
-		<h2>Bridge</h2>
-		<p class="mb-4">
-			|: Heilig Heilig, Gott allmächtig,<br />
-			Keiner ist wie du.<br />
-			Heilig Heilig, Gott allmächtig,<br />
-			Keiner ist wie du. :|
-		</p>
-		<h2>Chorus</h2>
-		<p class="mb-4">
-			Emmanuel, Gott mit uns,<br />
-			du lässt mich niemals los.<br />
-			Hirte und Herr, ja du wachst über mir,<br />
-			Emmanuel.
-		</p>
-		<h2>Ending</h2>
-		<p class="mb-4">|: Emmanuel :|</p>
-		<p class="ccli">
-			Hubert Pankratz | Reuben Morgan<br />
-			© 2005 Hillsong Music Publishing Australia<br />
-			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
-		</p>
-	</details>
-
 	<details>
 		<summary>Wenn wir Gott in der Höhe ehren</summary>
 		<h2>Vers 1</h2>
@@ -275,7 +189,6 @@
 			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
 		</p>
 	</details>
-
 	<details>
 		<summary>Stille Nacht, Heilige Nacht</summary>
 		<h2>Vers 1</h2>
@@ -316,6 +229,89 @@
 		</p>
 		<p class="ccli">
 			Franz Xaver Gruber | Joseph Mohr<br />
+			© Words: Public Domain; Music: Public Domain<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
+		</p>
+	</details>
+	<details>
+		<summary>Emmanuel</summary>
+		<h2>Vers 1</h2>
+		<p class="mb-4">
+			Heilig, heilig, ich will vor dir knien,<br />
+			mein König, Herr.<br />
+			Halleluja, denn du kamst zu uns<br />
+			und machst alles neu.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel.
+		</p>
+		<h2>Vers 2</h2>
+		<p class="mb-4">
+			Unbegreiflich, auch der kleinste Stern ist von dir gemacht.<br />
+			Dennoch liebst du und berufst du mich;<br />
+			Ich will dir folgen, Herr.
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel.
+		</p>
+		<h2>Bridge</h2>
+		<p class="mb-4">
+			|: Heilig Heilig, Gott allmächtig,<br />
+			Keiner ist wie du.<br />
+			Heilig Heilig, Gott allmächtig,<br />
+			Keiner ist wie du. :|
+		</p>
+		<h2>Chorus</h2>
+		<p class="mb-4">
+			Emmanuel, Gott mit uns,<br />
+			du lässt mich niemals los.<br />
+			Hirte und Herr, ja du wachst über mir,<br />
+			Emmanuel.
+		</p>
+		<h2>Ending</h2>
+		<p class="mb-4">|: Emmanuel :|</p>
+		<p class="ccli">
+			Hubert Pankratz | Reuben Morgan<br />
+			© 2005 Hillsong Music Publishing Australia<br />
+			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
+		</p>
+	</details>
+	<details>
+		<summary>O du fröhliche</summary>
+		<h2>Vers 1</h2>
+		<p class="mb-4">
+			O du fröhliche, o du selige,<br />
+			gnadenbringende Weihnachtszeit!<br />
+			Welt ging verloren,<br />
+			Christ ist geboren:<br />
+			Freue, freue dich, o Christenheit!
+		</p>
+		<h2>Vers 2</h2>
+		<p class="mb-4">
+			O du fröhliche, o du selige,<br />
+			gnadenbringende Weihnachtszeit!<br />
+			Christ ist erschienen,<br />
+			uns zu versühnen:<br />
+			Freue, freue dich, o Christenheit!
+		</p>
+		<h2>Vers 3</h2>
+		<p class="mb-4">
+			O du fröhliche, o du selige,<br />
+			gnadenbringende Weihnachtszeit!<br />
+			Himmlische Heere<br />
+			jauchzen dir Ehre:<br />
+			Freue, freue dich, o Christenheit!
+		</p>
+		<p class="ccli">
+			Heinrich Holzschuher | Johann Gottfried Herder | Johannes Daniel Falk<br />
 			© Words: Public Domain; Music: Public Domain<br />
 			Mit Genehmigung verwendet – CCLI-Lizenznr. 1879459
 		</p>
